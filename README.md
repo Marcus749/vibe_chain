@@ -15,7 +15,7 @@
 <p align="center">
   <a href="YOUR_VERCEL_URL">🚀 Live Demo</a> •
   <a href="YOUR_CONTRACT_ADDRESS">📜 Smart Contract</a> •
-  <a href="docs/DESIGN.md">🛡️ Design & Threat Model</a>
+  <a href="docs/DESIGN.md">🛡️ Design & Threat Model</a>  
 </p>
 
 ---
